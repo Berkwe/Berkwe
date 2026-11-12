@@ -52,19 +52,18 @@
 </div>
 <h1> </h1>
 
-<!--
-<div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=berkwe&show_icons=true&theme=tokyonight&hide_border=true" height="170"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=berkwe&layout=compact&theme=tokyonight&hide_border=true" height="170"> </div>
--->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=berkwe&theme=tokyo-night">
-<div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=berkwe&theme=tokyonight&hide_border=true"> </div>
+
+<div align="center"> <a href="https://www.last.fm/user/Berkwe_">
+  <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Berkwe_&amp;theme=tokyonight&amp;count=1&amp;width=310&amp;radius=23&amp;header=0&amp;time=0&amp;logo=0&amp;profile=off&amp;username=0&amp;avatar=0&amp;footer=wave" alt="Last.fm recently played" width="310" />
+</a> </div>
+
 
 <h1> </h1>
 
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31mwozjg75zk33ucdcl7oikum5nu&redirect=true" align="right"><img width="230dp" align="right" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mwozjg75zk33ucdcl7oikum5nu&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false"/></a> 
 <br clear="left"/> 
 <h3 align="left">Bana ulaşmak için :</h3>
 
-<table>
+<table align="center">
  <td>
   <a href="https://discord.com/users/461206901040873483" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="F7qaRp22bW" height="30" width="40" /></a>
  </td>
@@ -72,3 +71,4 @@
    <a href="mailto:berkwe64@proton.me" target="blank"><img align="center" src="https://logos-world.net/wp-content/uploads/2020/11/Gmail-Logo.png" height="30" width="40" /><a>
  </td>
  </table>
+ 
