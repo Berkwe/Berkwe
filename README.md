@@ -14,7 +14,7 @@
 
 
 <br clear=""/> 
-<li><bold>*</bold>
+<li><bold>* Şuan ultra gizli projeler üzerinde çalışıyorum.</bold>
 <h1></h1>
  <h3>
  Diller ve Araçlar :
@@ -51,6 +51,10 @@
   </table>
 </div>
 <h1> </h1>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=berkwe&theme=tokyo-night">
+<div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=berkwe&theme=tokyonight&hide_border=true"> </div>
+
 
 
 <div align="center"> <a href="https://www.last.fm/user/Berkwe_">
