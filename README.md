@@ -14,7 +14,7 @@
 
 
 <br clear=""/> 
-<li><bold>* Şuan ultra gizli projeler üzerinde çalışıyorum.</bold>
+<li><bold>Şuan ultra gizli projeler üzerinde çalışıyorum.</bold>
 <h1></h1>
  <h3>
  Diller ve Araçlar :
