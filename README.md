@@ -52,7 +52,7 @@
 </div>
 <h1> </h1>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=berkwe&theme=tokyo-night">
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=berkwe&theme=tokyo-night"> -->
 <div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=berkwe&theme=tokyonight&hide_border=true"> </div>
 
 
