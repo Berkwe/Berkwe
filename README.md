@@ -57,10 +57,13 @@
 
 
 
-<div align="center"> <a href="https://www.last.fm/user/Berkwe_">
-  <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Berkwe_&amp;theme=tokyonight&amp;count=1&amp;width=310&amp;radius=23&amp;header=0&amp;time=0&amp;logo=0&amp;profile=off&amp;username=0&amp;avatar=0&amp;footer=wave" alt="Last.fm recently played" width="310" />
-</a> </div>
-
+<div align="center"> 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Berkwe_&amp;theme=dark&amp;count=1&amp;width=310&amp;radius=23&amp;header=0&amp;logo=0&amp;profile=off&amp;username=0&amp;avatar=0&amp;loved=off" />
+  <source media="(prefers-color-scheme: light)" srcset="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Berkwe_&amp;theme=light&amp;count=1&amp;width=310&amp;radius=23&amp;header=0&amp;logo=0&amp;profile=off&amp;username=0&amp;avatar=0&amp;loved=off" />
+  <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Berkwe_&amp;theme=dark&amp;count=1&amp;width=310&amp;radius=23&amp;header=0&amp;logo=0&amp;profile=off&amp;username=0&amp;avatar=0&amp;loved=off" alt="Last.fm recently played" width="310" />
+</picture>
+</div>
 
 <h1> </h1>
 
