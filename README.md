@@ -14,8 +14,7 @@
 
 
 <br clear=""/> 
-<li><bold>Şuan ultra gizli projeler üzerinde çalışıyorum.</bold>
-<h1></h1>
+
  <h3>
  Diller ve Araçlar :
   
@@ -56,14 +55,14 @@
 <div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=berkwe&theme=tokyonight&hide_border=true"> </div>
 
 
-
+<!-- 
 <div align="center"> 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Berkwe_&amp;theme=dark&amp;count=1&amp;width=310&amp;radius=23&amp;header=0&amp;logo=0&amp;profile=off&amp;username=0&amp;avatar=0&amp;loved=off" />
   <source media="(prefers-color-scheme: light)" srcset="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Berkwe_&amp;theme=light&amp;count=1&amp;width=310&amp;radius=23&amp;header=0&amp;logo=0&amp;profile=off&amp;username=0&amp;avatar=0&amp;loved=off" />
   <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Berkwe_&amp;theme=dark&amp;count=1&amp;width=310&amp;radius=23&amp;header=0&amp;logo=0&amp;profile=off&amp;username=0&amp;avatar=0&amp;loved=off" alt="Last.fm recently played" width="310" />
 </picture>
-</div>
+</div>-->
 
 <h1> </h1>
 
